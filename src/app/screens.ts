@@ -82,7 +82,7 @@ function inventoryView(entries: LedgerEntry[], snapshot?: InventorySnapshot): st
 }
 
 const views: Record<Exclude<ScreenId, "character" | "offline-game">, string> = {
-home:\`<div class="jianghu-home">
+home:`<div class="jianghu-home">
   <div class="jianghu-scene" aria-hidden="true">
     <div class="jianghu-stars"></div><div class="jianghu-sun-halo"></div><div class="jianghu-sun"></div><div class="jianghu-sun-rays"></div>
     <svg class="jianghu-bird bird-large" viewBox="0 0 160 55"><path d="M4 30 Q18 15 35 28 Q44 35 54 29 Q70 13 88 25 Q101 32 115 26 Q130 17 148 22 Q130 24 119 34 Q102 42 86 31 Q70 24 58 39 Q42 47 29 35 Q17 25 4 30Z"/></svg>
@@ -105,7 +105,7 @@ home:\`<div class="jianghu-home">
     </section>
     <p class="jianghu-footnote">天地为局 · 众生为棋</p>
   </div>
-</div>\`,
+</div>`,
 gameplay:`<section class="world-time-panel" aria-label="Waktu Merzkava Universe">
   <div class="world-time-heading"><span>MERZKAVA · WORLD TIME</span><span class="gm-source">GM REPORTED</span></div>
   <div class="world-time-main"><div class="world-time-era"><small>ERA</small><strong id="session-era"></strong><span>YEAR <b id="session-year"></b></span></div><div class="world-time-clock"><small>WORLD CLOCK</small><strong id="session-clock"></strong><span id="session-cycle"></span></div></div>
